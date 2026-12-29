@@ -1,0 +1,8 @@
+GIMP Palette
+Name: Game Boy Pocket
+Columns: 4
+#
+ 24  24  24	Darkest (shade 3)
+ 74  81  56	Dark (shade 2)
+140 146 107	Light (shade 1)
+197 202 164	Lightest (shade 0)

@@ -1,0 +1,8 @@
+GIMP Palette
+Name: Game Boy
+Columns: 4
+#
+ 15  56  15	Darkest (shade 3)
+ 48  98  48	Dark (shade 2)
+139 172  15	Light (shade 1)
+155 188  15	Lightest (shade 0)

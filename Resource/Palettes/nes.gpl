@@ -1,0 +1,58 @@
+GIMP Palette
+Name: NES
+Columns: 16
+#
+ 89  89  95	Color 0
+  0   0 143	Color 1
+ 24   0 143	Color 2
+ 63   0 119	Color 3
+ 85   0  85	Color 4
+ 85   0  17	Color 5
+ 85   0   0	Color 6
+ 68  34   0	Color 7
+ 51  51   0	Color 8
+ 17  51   0	Color 9
+  0  51  17	Color 10
+  0  68  68	Color 11
+  0  68 102	Color 12
+  0   0   0	Color 13
+  8   8   8	Color 14
+170 170 170	Color 15
+  0  68 221	Color 16
+ 85  17 238	Color 17
+119   0 238	Color 18
+153   0 187	Color 19
+170   0  85	Color 20
+153  51   0	Color 21
+136  68   0	Color 22
+102 102   0	Color 23
+ 51 102   0	Color 24
+  0 102   0	Color 25
+  0 102  85	Color 26
+  0  85 136	Color 27
+238 238 238	Color 28
+ 68 136 255	Color 29
+119 119 255	Color 30
+153  68 255	Color 31
+187  68 238	Color 32
+204  85 153	Color 33
+221 102  68	Color 34
+204 136   0	Color 35
+187 170   0	Color 36
+119 187   0	Color 37
+ 34 187  34	Color 38
+ 34 187 119	Color 39
+ 34 187 204	Color 40
+ 68  68  68	Color 41
+153 204 255	Color 42
+170 170 255	Color 43
+187 153 255	Color 44
+221 153 255	Color 45
+238 153 221	Color 46
+238 170 170	Color 47
+238 187 153	Color 48
+238 221 136	Color 49
+187 221 136	Color 50
+153 221 153	Color 51
+153 221 187	Color 52
+153 221 238	Color 53
